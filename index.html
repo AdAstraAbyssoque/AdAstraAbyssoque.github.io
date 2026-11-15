@@ -536,8 +536,8 @@
           <span>Back to the dive</span>
         </button>
         <p class="footer__stats">
-          <span>Views <b id="vercount_value_site_pv">–</b></span>
-          <span>Visitors <b id="vercount_value_site_uv">–</b></span>
+          <span>Views <b id="busuanzi_value_site_pv">–</b></span>
+          <span>Visitors <b id="busuanzi_value_site_uv">–</b></span>
         </p>
         <p class="footer__credit">The bunny is 二粒 from <i>提摩西小队</i>, drawn by 东予薏米 (<a href="https://weibo.com/dyimmi" target="_blank" rel="noopener">Weibo</a> · <a href="https://space.bilibili.com/23530" target="_blank" rel="noopener">Bilibili</a>). Used non-commercially, all rights the artist's.</p>
         <p class="footer__legal">
@@ -557,12 +557,12 @@
   <script src="assets/vendor/gsap/Flip.min.js" defer></script>
   <script src="assets/js/abyss.js" defer></script>
   <script>
-    // Skip on local previews: Vercount would show the shared 127.0.0.1 totals and Cloudflare would record preview visits.
+    // Skip on local previews: busuanzi would show the shared 127.0.0.1 totals and Cloudflare would record preview visits.
     if (!/^(localhost|127\.0\.0\.1|\[::1\])?$/.test(location.hostname)) {
-      var counter = document.createElement("script");
-      counter.async = true;
-      counter.src = "https://events.vercount.one/js";
-      document.body.appendChild(counter);
+      var bsz = document.createElement("script");
+      bsz.async = true;
+      bsz.src = "https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js";
+      document.body.appendChild(bsz);
 
       var beacon = document.createElement("script");
       beacon.type = "module";
